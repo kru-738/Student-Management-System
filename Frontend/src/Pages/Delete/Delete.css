@@ -1,0 +1,576 @@
+/* delete.css  (styled to match Register.css) */
+
+.del-page {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1e293b;
+    background: linear-gradient(135deg, #eef4ff, #f8fbff);
+}
+
+.del-page *,
+.del-page *::before,
+.del-page *::after {
+    box-sizing: border-box;
+}
+
+/* Everything inside is centered at the same width as the Register page */
+.del-page > * {
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ---------- Header ---------- */
+.del-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    padding: 25px 30px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.del-header-icon {
+    flex: none;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    background: #fef2f2;
+    border-radius: 16px;
+}
+
+.del-header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.del-badge {
+    width: fit-content;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #dc2626;
+    background: #fef2f2;
+    border-radius: 20px;
+}
+
+.del-header-text h2 {
+    margin: 0;
+    font-size: 28px;
+    color: #172554;
+}
+
+.del-header-text p {
+    margin: 0;
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* ---------- Toast ---------- */
+.del-toast {
+    margin-bottom: 20px;
+    padding: 14px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 12px;
+    animation: del-fade 0.25s ease;
+}
+
+.del-toast.success {
+    color: #065f46;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+}
+
+.del-toast.error {
+    color: #b91c1c;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+@keyframes del-fade {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Stats ---------- */
+.del-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.del-stat {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.del-stat-icon {
+    flex: none;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    background: #eff6ff;
+    border-radius: 12px;
+}
+
+.del-stat strong {
+    display: block;
+    font-size: 26px;
+    line-height: 1.1;
+    color: #172554;
+}
+
+.del-stat p {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ---------- Cards ---------- */
+.del-card {
+    margin-bottom: 20px;
+    padding: 28px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.del-card-head {
+    margin-bottom: 18px;
+}
+
+.del-card-head h3 {
+    margin: 0 0 4px;
+    font-size: 19px;
+    color: #172554;
+}
+
+.del-card-head p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ---------- Buttons ---------- */
+.del-btn {
+    height: 45px;
+    padding: 0 22px;
+    font: 600 14px "Segoe UI", Arial, sans-serif;
+    white-space: nowrap;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.del-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.del-btn-primary {
+    color: white;
+    background: #2563eb;
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.2);
+}
+
+.del-btn-primary:hover:not(:disabled) {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.del-btn-danger {
+    color: white;
+    background: #dc2626;
+    box-shadow: 0 5px 12px rgba(220, 38, 38, 0.2);
+}
+
+.del-btn-danger:hover:not(:disabled) {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+.del-btn-outline {
+    color: #334155;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+.del-btn-outline:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.del-btn-ghost-danger {
+    height: 36px;
+    padding: 0 16px;
+    color: #dc2626;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.del-btn-ghost-danger:hover {
+    color: white;
+    background: #dc2626;
+    border-color: #dc2626;
+}
+
+.del-btn:focus-visible {
+    outline: 3px solid rgba(59, 130, 246, 0.5);
+    outline-offset: 2px;
+}
+
+/* ---------- Search ---------- */
+.del-search-row {
+    display: flex;
+    gap: 12px;
+}
+
+.del-search-row input,
+.del-list-head input {
+    height: 45px;
+    padding: 0 14px;
+    font-size: 14px;
+    color: #1e293b;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.del-search-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.del-search-row input:focus,
+.del-list-head input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.del-field-error {
+    margin: 10px 0 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: #dc2626;
+}
+
+.del-placeholder {
+    margin-top: 18px;
+    padding: 28px 20px;
+    font-size: 14px;
+    text-align: center;
+    color: #94a3b8;
+    border: 2px dashed #dbe3ee;
+    border-radius: 14px;
+}
+
+/* ---------- Found student ---------- */
+.del-found {
+    margin-top: 20px;
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+}
+
+.del-found-top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.del-avatar {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #dbeafe;
+    border-radius: 50%;
+}
+
+.del-found-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.del-found-info h4 {
+    margin: 0 0 8px;
+    font-size: 19px;
+    color: #172554;
+}
+
+.del-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.del-chips span {
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+}
+
+.del-marks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.del-mark {
+    padding: 10px 14px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.del-mark span {
+    display: block;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.del-mark strong {
+    font-size: 18px;
+    color: #172554;
+}
+
+.del-found-summary {
+    margin: 16px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    white-space: pre;
+}
+
+/* ---------- Student table ---------- */
+.del-list-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.del-list-head input {
+    flex: 0 1 280px;
+    min-width: 0;
+}
+
+.del-state {
+    margin: 0;
+    padding: 28px 0;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.del-state.error {
+    color: #dc2626;
+}
+
+.del-table-scroll {
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.del-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.del-table th {
+    padding: 13px 16px;
+    font-size: 13px;
+    text-align: left;
+    color: #334155;
+    background: #f1f5f9;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.del-table td {
+    padding: 11px 16px;
+    font-size: 14px;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.del-table td:first-child {
+    font-weight: 700;
+    color: #172554;
+}
+
+.del-table th:last-child,
+.del-table td:last-child {
+    text-align: right;
+}
+
+.del-table tr:last-child td {
+    border-bottom: none;
+}
+
+.del-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* ---------- Confirmation dialog ---------- */
+.del-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(3px);
+    animation: del-fade 0.2s ease;
+}
+
+.del-dialog {
+    width: 100%;
+    max-width: 440px;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, 0.3);
+}
+
+.del-dialog-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    background: #fef2f2;
+    border-radius: 50%;
+}
+
+.del-dialog h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    color: #172554;
+}
+
+.del-dialog p {
+    margin: 0 0 24px;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #64748b;
+}
+
+.del-dialog p strong {
+    color: #1e293b;
+}
+
+.del-dialog-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.del-dialog-actions .del-btn {
+    flex: 1;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .del-toast,
+    .del-overlay {
+        animation: none;
+    }
+
+    .del-btn {
+        transition: none;
+    }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+    .del-card {
+        padding: 22px;
+    }
+
+    .del-header {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .del-page {
+        padding: 20px 10px 40px;
+    }
+
+    .del-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .del-header-text {
+        align-items: center;
+    }
+
+    .del-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .del-search-row {
+        flex-direction: column;
+    }
+
+    .del-found-top {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .del-chips {
+        justify-content: center;
+    }
+
+    .del-found-top .del-btn {
+        width: 100%;
+    }
+
+    .del-list-head input {
+        flex: 1 1 100%;
+    }
+
+    .del-found-summary {
+        white-space: normal;
+    }
+}

@@ -1,0 +1,11 @@
+.env
+.vscode/
+node_modules/
+target/
+*.log
+
+.env
+.vscode/
+node_modules/
+target/
+*.log
