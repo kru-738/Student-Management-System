@@ -35,3 +35,25 @@ A full-stack web application designed to manage student records, process academi
 ### Backend Setup
 1. Clone the repository:
    https://github.com/kru-738/Student-Management-System
+
+
+
+## Screenshots
+
+### 1. Automated Grade Card with AI Remarks
+
+
+### 2. Student Management Dashboard
+<img width="1571" height="811" alt="image" src="https://github.com/user-attachments/assets/2cd09a7e-22ac-40d3-856c-abf77c5e4405" />
+
+
+### 3. Add / Edit Student & Marks
+<img width="625" height="868" alt="image" src="https://github.com/user-attachments/assets/ae036769-7f6c-4b7d-bf93-cda167ae5c42" />
+
+
+### 4. Fault Tolerance
+
+<img width="550" height="726" alt="image" src="https://github.com/user-attachments/assets/914a012a-e74a-4205-be26-51722a9df45c" />
+
+
+
