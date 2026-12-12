@@ -1,0 +1,5 @@
+target/
+.git
+.vscode/
+HELP.md
+hs_err_pid*.log
