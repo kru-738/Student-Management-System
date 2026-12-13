@@ -1,4 +1,4 @@
-import "./marksheet.css";
+import "./Marksheet.css";
 
 // Change these to your school details
 const SCHOOL_NAME = "M.S.Bidve College of Engineering, Latur";
