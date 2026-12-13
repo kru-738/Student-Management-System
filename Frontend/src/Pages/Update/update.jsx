@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./update.css";
 
-const API = "http://localhost:8081/api/students";
+const API = `${import.meta.env.VITE_API_URL || "https://onrender.com"}/api/students`;
 const MAX_MARKS = 100;
 
 const ordinal = (n) => ({ 1: "1st", 2: "2nd", 3: "3rd" }[n] || `${n}th`);

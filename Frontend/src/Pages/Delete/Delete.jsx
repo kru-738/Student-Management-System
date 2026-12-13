@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import "./Delete.css";
 
-const API = "http://localhost:8081/api/students";
+const API = `${import.meta.env.VITE_API_URL || "https://onrender.com"}/api/students`;
+
 
 function Delete() {
 

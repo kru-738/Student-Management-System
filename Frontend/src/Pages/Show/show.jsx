@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./show.css";
 
-const API = "http://localhost:8081/api/students";
+const API = `${import.meta.env.VITE_API_URL || "https://onrender.com"}/api/students`;
 
 // Change these to your college details
 const COLLEGE_NAME = "M.S.Bidve College of Engineering, Latur";

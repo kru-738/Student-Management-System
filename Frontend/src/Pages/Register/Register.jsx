@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import Marksheet from './Marksheet'
 import './Register.css'
 
-const API = 'http://localhost:8081/api/students'
+const API = `${import.meta.env.VITE_API_URL || "https://onrender.com"}/api/students`;
 const MAX_MARKS = 100
 const SUBJECTS = ['Mathematics', 'Science', 'English', 'Marathi', 'Social Science']
 
